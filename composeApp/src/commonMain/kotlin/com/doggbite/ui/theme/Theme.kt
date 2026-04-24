@@ -6,7 +6,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-val NeonGreen = Color(0xFFA2FF00)
+val NeonGreen = Color(0xFF9EFF00)
 val NeonOrange = Color(0xFFFF5722)
 
 val GreenBgStart = Color(0xFF0C1C11)

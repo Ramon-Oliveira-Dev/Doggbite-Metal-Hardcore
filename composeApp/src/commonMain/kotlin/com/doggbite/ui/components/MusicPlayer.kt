@@ -73,7 +73,8 @@ fun MusicPlayerCard(
                     Surface(
                         modifier = Modifier
                             .size(180.dp)
-                            .clip(RoundedCornerShape(24.dp)),
+                            .clip(RoundedCornerShape(24.dp))
+                            .border(1.dp, Color.White.copy(alpha = 0.1f), RoundedCornerShape(24.dp)),
                         color = Color.DarkGray
                     ) {
                         val imageRes = when(song.imageUrl) {

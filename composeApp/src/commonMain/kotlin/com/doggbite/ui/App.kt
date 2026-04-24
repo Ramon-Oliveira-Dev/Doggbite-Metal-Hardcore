@@ -177,7 +177,7 @@ fun Header(isOrangeTheme: Boolean, onThemeToggle: () -> Unit) {
             color = Color.White,
             style = MaterialTheme.typography.headlineSmall.copy(
                 fontWeight = FontWeight.Black,
-                letterSpacing = 2.sp
+                letterSpacing = 4.sp
             )
         )
 
